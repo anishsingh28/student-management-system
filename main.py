@@ -91,6 +91,8 @@ while True:
                             print(f"Semester  : {student['semester']}")
                             print("-" * 30)
                             break
+                    else:
+                        print("no student found")
                 elif search_choice == "3":
                     break
     elif choice == '4':
